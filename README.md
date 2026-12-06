@@ -1,7 +1,5 @@
 # BlackBattleship — Testes de Caixa-Preta e Aceitação
 
-> **Vídeo de Demonstração (Selenide & Allure Report):** [Ver demonstração no YouTube](https://www.youtube.com/watch?v=INSERIR_LINK_AQUI)
-
 ## Identificação do Grupo
 * **LEI-130507** — João Valério
 * **LEI-130508** — João Cabanas
