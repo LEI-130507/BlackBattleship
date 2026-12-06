@@ -18,7 +18,7 @@ Este repositório contém os testes funcionais (caixa-preta/aceitação) da apli
 ## Scrum Product Backlog (Batalha Naval Online)
 
 ### Configuração de Perfil e Lobby
-* **US01 — Definir Nickname:** Como jogador, quero definir e guardar o meu *nickname* na página principal, para ser identificado nas partidas e torneios.
+* **US01 — Alterar Idioma da Interface:** Como jogador, quero selecionar o idioma da página principal (ex.: Português ou Inglês), para jogar numa língua que compreenda facilmente.
 * **US02 — Consultar Regras do Jogo:** Como novo jogador, quero aceder às instruções e regras do jogo na página principal, para compreender as diferenças face à batalha naval tradicional antes de jogar.
 * **US03 — Criar Partida com Convite:** Como jogador, quero criar uma sala de jogo privada e gerar um *link* de convite partilhável, para desafiar um colega diretamente.
 * **US04 — Jogar Contra o Computador (Robot):** Como jogador, quero iniciar uma partida rápida contra um *robot* (IA), para praticar sem depender de outro jogador online.
