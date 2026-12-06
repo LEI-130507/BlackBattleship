@@ -5,11 +5,13 @@ import org.junit.jupiter.api.*;
 import static org.junit.jupiter.api.Assertions.*;
 
 import org.openqa.selenium.By;
+import org.openqa.selenium.JavascriptExecutor;
 import org.openqa.selenium.WebDriver;
 import org.openqa.selenium.WebElement;
 import org.openqa.selenium.chrome.ChromeDriver;
 
 import java.time.Duration;
+import java.util.List;
 import java.util.logging.Level;
 import java.util.logging.Logger;
 
@@ -39,7 +41,13 @@ public class MainPageTest {
     @Test
     public void search() throws InterruptedException {
         Thread.sleep(3000);
-        mainPage.searchButton.click();
+        // 1. Accept cookies if the banner is covering the page
+        List<WebElement> cookieBtn = driver.findElements(By.cssSelector("button[data-jetbrains-cookies-banner-action='ACCEPT_ALL']"));
+        if (!cookieBtn.isEmpty()) {
+            cookieBtn.get(0).click();
+        }
+
+        ((JavascriptExecutor) driver).executeScript("arguments[0].click();", mainPage.searchButton);
         //Thread.sleep(1000);
         WebElement searchField = driver.findElement(By.cssSelector("[data-test-id='search-input']"));
         searchField.sendKeys("Selenium");
